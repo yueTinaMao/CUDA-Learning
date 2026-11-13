@@ -1,0 +1,48 @@
+# ---- 编译产物 / 可执行 ----
+*.o
+*.obj
+*.cu.obj
+*.exe
+*.out
+*.s
+*.cubin
+*.ptx
+bin/
+build/
+out/
+
+# ---- CUDA 构建中间文件 ----
+*.i
+*.ii
+*.gpu
+*.fatbin
+*.d
+
+# ---- Visual Studio / 工程缓存 ----
+.vs/
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+Debug/
+Release/
+x64/
+x86/
+*.user
+
+# ---- 书籍 / 大文件（版权 + 体积） ----
+*.pdf
+
+# ---- Nsight / profiling ----
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+reports/
+
+# ---- 编辑器 / 系统 ----
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
